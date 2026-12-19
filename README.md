@@ -5,7 +5,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joseph-smith-9b7951148)
 [![Email](https://img.shields.io/badge/Email-jdsmithdev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jdsmithdev@gmail.com)
 [![Location](https://img.shields.io/badge/Chicago%2C%20IL-1F2937?style=for-the-badge)](https://github.com/ChicagoMicroDev)
-[![Open to Opportunities](https://img.shields.io/badge/Open_to_Opportunities-16A34A?style=for-the-badge)](mailto:jdsmithdev@gmail.com)
 
 I build reliable backend systems in C#/.NET, modern React/TypeScript web applications, and AI-accelerated engineering workflows. I care about clean architecture, measurable performance, and shipping practical software that solves real business problems.
 
